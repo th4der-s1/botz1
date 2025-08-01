@@ -17,5 +17,5 @@
 
 Скачайте проект, или клонируйте с Git (если используете):
 ```bash
-git clone https://github.com/your_username/your_bot_repo.git
-cd your_bot_repo
+git clone https://github.com/th4der-s1/botz1
+cd botz1
